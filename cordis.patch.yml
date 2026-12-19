@@ -1,0 +1,5 @@
+# dsh-memory-panel bundle patch: inserts this plugin into a profile's layer stack.
+# Applied when a profile lists this bundle in package.json's dsh.profile.bundles.
+- insert:
+    - id: memory-panel
+      name: 'dsh-memory-panel'
